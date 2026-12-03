@@ -1,0 +1,98 @@
+@use '../../../shared/styles/mixins' as *;
+
+.about-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  &__hero {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  &__eyebrow {
+    margin: 0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  &__title {
+    margin: 0;
+    font-size: clamp(1.65rem, 3vw, 2.2rem);
+  }
+
+  &__subtitle {
+    margin: 0;
+    max-width: 720px;
+    color: var(--text-secondary);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.1rem;
+
+    @include respond-min(768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__card {
+    @include card-surface;
+    padding: 1.35rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  &__card-title {
+    margin: 0;
+    font-size: 1.125rem;
+  }
+
+  &__card-text {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  &__list {
+    margin: 0;
+    padding-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      background-color: var(--bg-secondary);
+      color: var(--text-primary);
+    }
+  }
+
+  &__actions-card {
+    @include card-surface;
+    padding: 1.35rem 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  &__actions-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}
