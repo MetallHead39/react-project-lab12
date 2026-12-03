@@ -1,0 +1,89 @@
+// Design tokens & theme CSS custom properties
+
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1240px;
+
+:root,
+[data-theme='light'] {
+  --bg-primary: #faf8f5;
+  --bg-secondary: #f1ece4;
+  --bg-elevated: #ffffff;
+  --bg-muted: #e7e0d5;
+  --bg-overlay: rgba(24, 21, 18, 0.55);
+
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --text-muted: #78716c;
+  --text-on-accent: #ffffff;
+
+  --border-color: #e4ddd2;
+  --border-strong: #cfc5b6;
+
+  --accent: #a8421b;
+  --accent-hover: #8d3514;
+  --accent-soft: rgba(168, 66, 27, 0.1);
+
+  --success: #246a47;
+  --success-soft: rgba(36, 106, 71, 0.12);
+  --warning: #b06c07;
+  --warning-soft: rgba(176, 108, 7, 0.13);
+  --danger: #b82b2b;
+  --danger-soft: rgba(184, 43, 43, 0.12);
+  --info: #235d8c;
+  --info-soft: rgba(35, 93, 140, 0.12);
+
+  --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.06), 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-md: 0 8px 24px rgba(28, 25, 23, 0.08), 0 2px 6px rgba(28, 25, 23, 0.04);
+  --shadow-lg: 0 20px 48px rgba(28, 25, 23, 0.16);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Georgia', 'Cambria', 'Times New Roman', Times, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --header-height: 68px;
+  --container-max: 1200px;
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg-primary: #131210;
+  --bg-secondary: #1d1b18;
+  --bg-elevated: #23201c;
+  --bg-muted: #2e2a25;
+  --bg-overlay: rgba(0, 0, 0, 0.72);
+
+  --text-primary: #f4f0e8;
+  --text-secondary: #bcb4a7;
+  --text-muted: #8c8478;
+  --text-on-accent: #ffffff;
+
+  --border-color: #332e28;
+  --border-strong: #49423a;
+
+  --accent: #de6b3f;
+  --accent-hover: #ec7f55;
+  --accent-soft: rgba(222, 107, 63, 0.16);
+
+  --success: #45a876;
+  --success-soft: rgba(69, 168, 118, 0.16);
+  --warning: #e09c2b;
+  --warning-soft: rgba(224, 156, 43, 0.16);
+  --danger: #e25858;
+  --danger-soft: rgba(226, 88, 88, 0.16);
+  --info: #5aa1d8;
+  --info-soft: rgba(90, 161, 216, 0.16);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 52px rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+}
