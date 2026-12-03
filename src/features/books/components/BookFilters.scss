@@ -1,0 +1,44 @@
+@use '../../../shared/styles/mixins' as *;
+
+.book-filters {
+  @include card-surface;
+  padding: 1rem 1.15rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  align-items: end;
+
+  @include respond-min(640px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @include respond-min(960px) {
+    grid-template-columns: 2fr 1.1fr 1fr auto;
+  }
+
+  &__search {
+    position: relative;
+  }
+
+  &__search-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  &__search-icon {
+    position: absolute;
+    left: 0.8rem;
+    color: var(--text-muted);
+    pointer-events: none;
+  }
+
+  &__search-input {
+    padding-left: 2.35rem;
+  }
+
+  &__reset {
+    display: flex;
+    align-items: flex-end;
+  }
+}
